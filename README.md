@@ -1,16 +1,30 @@
-# teste_tecnico_desenvolvedor_flutter
+Assunto: Entrega de Teste Técnico - Desenvolvedor Flutter - Fernando Moura de Paula
+Olá, pessoal,
 
-A new Flutter project.
+Espero que estejam bem.
 
-## Getting Started
+Gostaria de formalizar a entrega do meu teste técnico para a posição de Desenvolvedor Flutter. O projeto consiste em um aplicativo que realiza o consumo da API JSONPlaceholder, gerenciamento de estado para listagem e cadastro de posts, além de diferenciais focados em resiliência e qualidade de software.
 
-This project is a starting point for a Flutter application.
+Link do Repositório: https://github.com/fernandotech153-code/teste_tecnico_desenvolvedor_flutter
 
-A few resources to get you started if this is your first Flutter project:
+Principais Funcionalidades Implementadas:
+Integração de API: Consumo de dados via GET e envio de novos registros via POST.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Formulário com Validação: Campos de título e descrição com regras de obrigatoriedade e tratamento de estados.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Armazenamento Local (Diferencial): Implementação de persistência com SharedPreferences.
+
+Estratégia de Sincronização: Desenvolvi uma lógica de mesclagem (merge) de dados para garantir que novos posts criados localmente permaneçam visíveis mesmo após o recarregamento da aplicação, suprindo a limitação de persistência da API simulada.
+
+Testes Unitários (Diferencial): Cobertura de testes para o serviço de API (ApiService) e para os componentes de formulário, garantindo a integridade da lógica de negócio.
+
+Observações Técnicas:
+O projeto foi estruturado seguindo boas práticas de organização de pastas (models, services, screens, widgets) para facilitar a manutenção e escalabilidade. O código é totalmente compatível com Web e Mobile.
+
+Fico à disposição para uma conversa técnica onde poderei detalhar as decisões de arquitetura tomadas durante o desenvolvimento.
+
+Atenciosamente,
+
+Fernando Moura de Paula
+Full Stack Developer | Diadema - SP
+www.linkedin.com/in/fernando-moura-924bb2131
